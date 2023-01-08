@@ -29,7 +29,7 @@
 
 
 <br /><br />
-# CI/CD Configuration
+# Netlify Configuration
 
 
 #### Netlify
