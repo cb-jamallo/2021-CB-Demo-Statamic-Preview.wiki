@@ -4,10 +4,10 @@
 2. Update proper Git, Git Account, Git provider, and Git Repo info in configuration
 
 <br /><br />
-# Domain Registrar & Hosting
+# Website Registrar & Hosting
 
 <br /><br />
-# Set-up
+# Website Set-up
 
 1. **Navigate to** ```Content -> Collections -> Website``` in the main nav
 
@@ -33,7 +33,7 @@
 
 
 <br /><br />
-# Configuration
+# Website Configuration
 
 
 ## Netlify
