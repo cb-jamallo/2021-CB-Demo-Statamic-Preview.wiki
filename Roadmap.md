@@ -1,6 +1,8 @@
 ## Release 3.0
 
-- Website component & design system(s) management
+- Custom Website component & design system(s) management
+   - [Blacklight]() (preferred) or [Storybook]()
+- Enhanced shortcode usage and pattern usage decisions
 
 ## Release 2.0
 
