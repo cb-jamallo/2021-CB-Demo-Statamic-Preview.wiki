@@ -72,3 +72,5 @@
 2. **Select a domain**
 
 3. **Select the Local environment**
+
+## Templates
