@@ -15,17 +15,18 @@
 
 - User & Group general set-up
 - Collection schema planning & design
-  - Website
-  - Website Controller
+  - Website & Website Controller creation
 - Dashboard style management
   - Dashboard developer support styles
-    - See ```app/public/vendors/app/js/cp-custom-hooks.css```
+    - Apply app hooks ```app/ServiceProviders/AppServiceProvider.php```
+      - See ```app/public/vendors/app/js/cp-custom-hooks.css```
+      - See ```app/public/vendors/app/js/cp-custom-website-form.css```
+      - See ```app/public/vendors/app/js/cp-custom-hooks.js```
 - Saving & publishing
-  - Dashboard developer support feedback
-    - See: ```app/public/vendors/app/js/cp-custom-hooks.js```
-  - CI/CD Github repo
-    - Statamic root main branch
-      - Website build branch 
-        ```{slug}-{target}``` location ```app/storage/private/website-build-{target}/{slug}```
+  - Apply app event listener hooks ```app/ServiceProviders/EventServiceProvider.php```
+  - Apply website & Website Controller CI/CD Github commits
+    - Statamic app root === main branch
+    - Website build branch === ```{slug}-{target}``` @ ```app/storage/private/website-build-{target}/{slug}```
   - Publish handling ( parse, build, shortcode basics, etc...)
-    - Build
+    - ....
+- **_Website & Website Set-up, configure, and instructions to be created...._**
