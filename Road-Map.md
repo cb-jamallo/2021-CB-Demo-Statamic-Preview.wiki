@@ -14,7 +14,6 @@
 ## Release 1.0
 [ Documentation ]( https://github.com/cb-jamallo/2021-CB-Demo-Statamic-Preview/wiki/Road-Map )
 
-<br /><br />
 - User & Group general set-up
 - Collection schema planning & design
   - Website & Website Controller creation
