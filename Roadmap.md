@@ -4,7 +4,8 @@
 
 ## Release 2.0
 
-- Website form CRUD & submission management
+- Custom [ Website Previews ](https://statamic.dev/live-preview#preview-targets)
+- Custom Website form CRUD & submission management
   - Security & Validation
     - Encrypt / Decrypt
   - Saving & Storing
@@ -15,7 +16,7 @@
 [ Documentation ]( https://github.com/cb-jamallo/2021-CB-Demo-Statamic-Preview/wiki/Road-Map )
 
 - User & Group general set-up
-- Collection schema planning & design
+- Custom collection schema planning & design
   - Website & Website Controller creation
   - Saving & publishing
     - Apply app event listener hooks ```app/ServiceProviders/EventServiceProvider.php```
@@ -24,7 +25,7 @@
       - Website build branch === ```{slug}-{target}``` @ ```app/storage/private/website-build-{target}/{slug}```
     - Publish handling ( parse, build, shortcode basics, etc...)
       - .... 
-- Dashboard style management
+- Custom dashboard style management
   - Dashboard developer support styles
     - Apply app hooks ```app/ServiceProviders/AppServiceProvider.php```
       - See ```app/public/vendors/app/js/cp-custom-hooks.css```
