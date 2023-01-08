@@ -65,6 +65,11 @@
 
 11. **Select Deploy Site** button to finish
 
+12. **Navigate to Overview**
+   - **Navigate to Site Settings**
+   - **Change this Name** to the domain for production url or ```{slug}-{environment}``` for local, development, stage, and previews
+      - ex: ```{slug}-{environment}.netlify.app``` or ``````{slug}-{environment}.{domain}``` will be the sites' domain
+
 
 #### Statamic
 1. **Navigate to** ```Content -> Collections -> Website Controller```
