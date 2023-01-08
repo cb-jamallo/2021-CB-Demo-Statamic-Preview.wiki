@@ -73,4 +73,5 @@
 
 3. **Select the Local environment**
 
-## Templates
+<br /><br />
+#Templates
