@@ -1,7 +1,6 @@
 # Release 1.0
 
-[ Documentation ]( https://github.com/cb-jamallo/2021-CB-Demo-Statamic-Preview/wiki/Docs )
-
+[ Documentation ]( https://github.com/cb-jamallo/2021-CB-Demo-Statamic-Preview/wiki/Docs )<br/>
 [ Roadmap ]( https://github.com/cb-jamallo/2021-CB-Demo-Statamic-Preview/wiki/Roadmap )
 
 - User & Group general set-up
