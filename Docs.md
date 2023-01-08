@@ -3,6 +3,22 @@
 1. Set-up the process domain registration and hosting - pref GoDaddy for domain's and Netlify for hosting
 2. Update proper Git, Git Account, Git provider, and Git Repo info in configuration
 
+
+<br /><br />
+# Statamic Registrar & Hosting
+
+# Statamic Set-up & Configuration
+
+1. Install all statamic system requirements
+   - Laravel ^8.73.0
+   - Composer ^2.19
+   - [ Guzzle ](https://statamic.dev/email#drivers)
+2. Install all website build requirements
+   - PHP ^8.0.8
+   - Node ^16.18.0
+   - NPM ^8.19.2
+   - NVM ^0.39.2
+
 <br /><br />
 # Website Registrar & Hosting
 
