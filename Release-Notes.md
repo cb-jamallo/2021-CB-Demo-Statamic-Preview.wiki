@@ -2,7 +2,7 @@
 
 [ Documentation ]( https://github.com/cb-jamallo/2021-CB-Demo-Statamic-Preview/wiki/Docs )
 
-[ Rpadmap ]( https://github.com/cb-jamallo/2021-CB-Demo-Statamic-Preview/wiki/Roadmap )
+[ Roadmap ]( https://github.com/cb-jamallo/2021-CB-Demo-Statamic-Preview/wiki/Roadmap )
 
 - User & Group general set-up
 - Collection schema planning & design
