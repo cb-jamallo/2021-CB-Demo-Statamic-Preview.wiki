@@ -48,13 +48,15 @@
 
 6. **Select the Owner** & the **Branch**
 
-7. **Add the base directory**
+7. **Add the base directory** 
+   - ex: ```/storage/app/private/website-build-{environment}/{slug}```
 
 8. **Add the build command** ```npm run {environment}``` 
    - Example: ```npm run development```
    - Options: [ local, development, stage, preview, production ]
 
 9. **Add the publish directory**
+   - ex: ```/storage/app/private/website-build-{environment}/{slug}/build```
 
 10. **Select Advanced** as required
    - **Add env variables** as required
