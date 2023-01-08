@@ -1,5 +1,3 @@
-# Table of Contents
-
 ## Release 3.0
 
 - Website component & design system(s) management
