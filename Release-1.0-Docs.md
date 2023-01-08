@@ -29,12 +29,13 @@
 
 
 <br /><br />
-# Netlify Configuration
+# Configuration
 
 
-#### Netlify
+## Netlify
 
 
+#### Netlify CI/CD
 1. **Log into Netlify** CastleBranch account
 
 2. **Navigate to Sites** in the main nav
@@ -46,7 +47,7 @@
 
 5. **Pick the provide**
 
-6. **Select the Owner** & the **Branch**
+6. **Select the Owner** & the **Branch to deploy**
 
 7. **Add the base directory** 
    - ex: ```/storage/app/private/website-build-{environment}/{slug}```
