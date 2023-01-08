@@ -1,9 +1,14 @@
 <br /><br />
-# Setting up a Website & Website Controller
+## TO-DOs UPON FINAL 1.0 DEPLOYMENT
+1. Update proper Git, Git Account, Git provider, and Git Repo info in configuration
 
-1. **Navigate to** ```Content -> Collections -> Website```
+<br /><br />
+# Set-up
+
+1. **Navigate to** ```Content -> Collections -> Website``` in the main nav
 
 2. **Select Create Entry** button in upper right
+
 3. **Select the 'Domain' tab** in the main content area
    - **Create a Title**: Enter the domain to the website. ex: ```castlebranch.com```
    - **Create a Slug**: Enter the 'slug' to match the domain. ex: ```castlebranch-com```
@@ -24,8 +29,43 @@
 
 
 <br /><br />
-# Setting up a WebsiteController
+# CI/CD Configuration
 
-### Netlify
 
-## Template(s)
+#### Netlify
+
+
+1. **Log into Netlify** CastleBranch account
+
+2. **Navigate to Sites** in the main nav
+
+3. **Select Add Site** button in the content area
+    - **Choose Add from existing project**
+
+4. **Select the Github option** as the Git provider
+
+5. **Pick the provide**
+
+6. **Select the Owner** & the **Branch**
+
+7. **Add the base directory**
+
+8. **Add the build command** ```npm run {environment}``` 
+   - Example: ```npm run development```
+   - Options: [ local, development, stage, preview, production ]
+
+9. **Add the publish directory**
+
+10. **Select Advanced** as required
+   - **Add env variables** as required
+   - **Add functions directory** as required
+
+11. **Select Deploy Site** button to finish
+
+
+#### Statamic
+1. **Navigate to** ```Content -> Collections -> Website Controller```
+
+2. **Select a domain**
+
+3. **Select the Local environment**
