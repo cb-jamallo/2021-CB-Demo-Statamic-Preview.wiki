@@ -1,6 +1,10 @@
 <br /><br />
 ## TO-DOs UPON FINAL 1.0 DEPLOYMENT
-1. Update proper Git, Git Account, Git provider, and Git Repo info in configuration
+1. Set-up the process domain registration and hosting - pref GoDaddy for domain's and Netlify for hosting
+2. Update proper Git, Git Account, Git provider, and Git Repo info in configuration
+
+<br /><br />
+# Domain Registrar & Hosting
 
 <br /><br />
 # Set-up
