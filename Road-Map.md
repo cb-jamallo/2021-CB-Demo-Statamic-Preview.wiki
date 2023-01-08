@@ -12,7 +12,9 @@
   - Exporting
 
 ## Release 1.0
+[ Documentation ]( https://github.com/cb-jamallo/2021-CB-Demo-Statamic-Preview/wiki/Road-Map )
 
+<br /><br />
 - User & Group general set-up
 - Collection schema planning & design
   - Website & Website Controller creation
@@ -22,8 +24,7 @@
       - Statamic app root === main branch
       - Website build branch === ```{slug}-{target}``` @ ```app/storage/private/website-build-{target}/{slug}```
     - Publish handling ( parse, build, shortcode basics, etc...)
-      - ....
- - [ Documentation ]( https://github.com/cb-jamallo/2021-CB-Demo-Statamic-Preview/wiki/Road-Map ) 
+      - .... 
 - Dashboard style management
   - Dashboard developer support styles
     - Apply app hooks ```app/ServiceProviders/AppServiceProvider.php```
